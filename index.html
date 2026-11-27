@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D. Yesu Rani – .NET Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f9;--surface:#ffffff;--ink:#12203a;--muted:#4a5a75;--line:#c9d3e0;--teal:#0f766e;--teal-soft:#d5efeb;--amber:#b87f00;--amber-soft:#fbeec7;
+  color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--surface:#16213a;--ink:#e8eef9;--muted:#a3b2cc;--line:#2c3b5a;--teal:#4fd1c1;--teal-soft:#12403f;--amber:#f0b840;--amber-soft:#3d3010;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1626;--surface:#16213a;--ink:#e8eef9;--muted:#a3b2cc;--line:#2c3b5a;--teal:#4fd1c1;--teal-soft:#12403f;--amber:#f0b840;--amber-soft:#3d3010;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;line-height:1.1;margin:0}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:20px 0;font-weight:500}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:28px 0 56px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;letter-spacing:-.02em}
+.hero p.role{font-size:1.25rem;font-weight:600;color:var(--teal);margin:14px 0 10px}
+.hero p.lead{color:var(--muted);max-width:46ch;margin:0 0 22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--teal)}
+.btn.main{background:var(--teal);color:var(--bg)}
+.btn.alt{color:var(--teal)}
+.reg{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;overflow-x:auto}
+.reg h2{font-size:.95rem;margin-bottom:10px;color:var(--muted);font-weight:600}
+.reg table{border-collapse:collapse;width:100%;min-width:340px;font-size:.78rem}
+.reg th{font-weight:500;color:var(--muted);padding:2px 0;text-align:center}
+.reg th:first-child,.reg td:first-child{text-align:left;padding-right:10px;white-space:nowrap;font-weight:600;font-size:.82rem}
+.reg td{text-align:center;padding:3px 0}
+.reg span{display:inline-block;width:20px;height:20px;line-height:20px;border-radius:4px;font-weight:600;font-size:.7rem}
+.p{background:var(--teal-soft);color:var(--teal)}
+.a{background:var(--amber-soft);color:var(--amber)}
+.reg .note{margin:10px 0 0;font-size:.8rem;color:var(--muted)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+section>h2{font-size:2rem;margin-bottom:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.about p{max-width:62ch;margin:0 0 14px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.facts div strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:2rem;color:var(--teal);line-height:1}
+.facts div{color:var(--muted);font-size:.92rem}
+.skills h3{font-size:1.05rem;margin-bottom:8px}
+.skills ul{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 12px;font-size:.92rem}
+.job{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job time{color:var(--muted);font-size:.92rem}
+.job h3{font-size:1.15rem}
+.job .org{color:var(--muted);margin:2px 0 6px}
+.job ul{margin:6px 0 0;padding-left:20px}
+.job li{margin-bottom:4px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px}
+.proj h3{font-size:1.5rem;margin-bottom:6px}
+.proj .tags{color:var(--teal);font-weight:600;margin:0 0 14px}
+.proj ul{padding-left:20px;margin:0 0 14px}
+.proj li{margin-bottom:6px}
+.learn{background:var(--amber-soft);border-radius:8px;padding:14px 18px;margin-top:18px}
+table.edu{width:100%;border-collapse:collapse}
+table.edu td{padding:8px 0;border-bottom:1px solid var(--line)}
+table.edu td:last-child{text-align:right;color:var(--muted);white-space:nowrap;padding-left:12px}
+.contact p{margin:0 0 8px}
+footer{padding:28px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:4px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#project">Project</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+  <div>
+    <h1>D. Yesu Rani</h1>
+    <p class="role">.NET developer who builds attendance and payroll systems</p>
+    <p class="lead">Five years of ASP.NET, Web API and SQL Server work, backed by teaching experience that makes me a clear communicator and a patient mentor.</p>
+    <div class="btns"><a class="btn main" href="mailto:yesurani24@gmail.com">Email me</a><a class="btn alt" href="#project">See my project</a></div>
+  </div>
+  <div class="reg" aria-label="Sample attendance register">
+    <h2>Attendance register, the kind of screen I build</h2>
+    <table id="reg"></table>
+    <p class="note">P = present, A = absent. Sample data.</p>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>I am a software engineer with more than 15 years of combined experience in software development and technical teaching. For the last five years I have built enterprise applications on the Microsoft .NET stack at Aparajitha Software Service in Madurai.</p>
+  <p>I enjoy turning HR and payroll rules into reliable software: accurate records, clear approvals and reports that run fast. My years as an Assistant Professor taught me to explain technical ideas simply and to guide people step by step.</p>
+  <div class="facts">
+    <div><strong>5</strong>years in .NET</div>
+    <div><strong>15+</strong>years in software and teaching</div>
+    <div><strong>MCA</strong>and M.Phil.</div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills</h2>
+  <div class="two">
+    <div>
+      <h3>.NET development</h3>
+      <ul><li>ASP.NET</li><li>.NET Core</li><li>MVC</li><li>Web API</li><li>VB.NET</li></ul>
+      <h3>Databases</h3>
+      <ul><li>SQL Server</li><li>Stored procedures</li><li>Query optimisation</li><li>Oracle</li></ul>
+    </div>
+    <div>
+      <h3>Other tools</h3>
+      <ul><li>Python</li><li>PHP</li><li>Git</li><li>AI tools and prompt engineering</li></ul>
+      <h3>Working style</h3>
+      <ul><li>Mentoring</li><li>Requirements analysis</li><li>Report design</li><li>On-time delivery</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job"><time>5 years to present</time><div><h3>Software Engineer (.NET Developer)</h3><p class="org">Aparajitha Software Service (P) Ltd., Madurai</p><ul><li>Built core modules of an Employee Attendance Management System for HR and payroll teams.</li><li>Optimised complex SQL queries to speed up daily and monthly reports.</li></ul></div></div>
+  <div class="job"><time>3 years</time><div><h3>Project Developer (remote)</h3><p class="org">Final-year projects for BE, ME, M.Phil. and Ph.D. students</p></div></div>
+  <div class="job"><time>2016 – 2018</time><div><h3>Assistant Professor</h3><p class="org">Annai Fathima College, Thirumangalam, Madurai</p></div></div>
+  <div class="job"><time>2015 – 2016</time><div><h3>Assistant Professor</h3><p class="org">Arul Anandar College, Karumathur, Madurai</p></div></div>
+  <div class="job"><time>2009 – 2013</time><div><h3>Project Developer</h3><p class="org">SRM Infotech, SS Colony, Madurai</p></div></div>
+  <div class="job"><time>2006 – 2008</time><div><h3>Faculty</h3><p class="org">Kolping Computer Center, Madurai</p></div></div>
+</section>
+
+<section id="project">
+  <h2>Featured project</h2>
+  <div class="proj">
+    <h3>Employee Attendance Management System</h3>
+    <p class="tags">ASP.NET, .NET Core, MVC, Web API, SQL Server, Git</p>
+    <ul>
+      <li>Designed SQL Server stored procedures that process biometric punch data and connected biometric devices to a central database.</li>
+      <li>Built shift scheduling, weekly-off, holiday, leave and overtime modules, plus payroll export.</li>
+      <li>Created attendance correction and approval workflows with role-based access control and Excel bulk-upload validation.</li>
+      <li>Delivered daily and monthly reports for HR and payroll, and tuned slow queries so reports load faster.</li>
+    </ul>
+    <p><strong>Impact:</strong> HR and payroll teams receive accurate attendance data on time, with one reliable source for attendance, leave and overtime.</p>
+    <div class="learn"><strong>Now building:</strong> a React front end for an attendance dashboard that talks to my own ASP.NET Core Web API.</div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <table class="edu">
+    <tr><td>M.Phil., Mother Teresa Women’s University, Kodaikanal</td><td>2015 · 84%</td></tr>
+    <tr><td>MCA, Madurai Kamaraj University</td><td>2013 · 74%</td></tr>
+    <tr><td>BCA, Madurai Kamaraj University</td><td>2009 · 65%</td></tr>
+    <tr><td>DCE, Government Polytechnic College, Madurai</td><td>2006 · 88%</td></tr>
+  </table>
+  <p style="margin-top:18px">Published: “Intensity Reduction Method Using Wavelet for Compressing Grey Scale Images”, Indian Journal of Applied Research, April 2015.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>I would love to hear about your .NET projects.</p>
+  <p><a href="mailto:yesurani24@gmail.com">yesurani24@gmail.com</a></p>
+  <p><a href="tel:+917871637662">7871637662</a></p>
+  <p>Madurai, Tamil Nadu</p>
+</section>
+
+<footer>© D. Yesu Rani</footer>
+</div>
+<script>
+(function(){
+  var names=["Ravi","Meena","Karthik","Divya","Suresh"],days=12,t=document.getElementById("reg");
+  var h="<tr><th></th>";
+  for(var d=1;d<=days;d++)h+="<th>"+d+"</th>";
+  h+="</tr>";
+  names.forEach(function(n,i){
+    h+="<tr><td>"+n+"</td>";
+    for(var d=1;d<=days;d++){
+      var absent=(d*(i+3)+i)%11===0;
+      h+='<td><span class="'+(absent?"a":"p")+'">'+(absent?"A":"P")+"</span></td>";
+    }
+    h+="</tr>";
+  });
+  t.innerHTML=h;
+})();
+</script>
+</body>
+</html>
